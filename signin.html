@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Sign In</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<style>
+    .logo {
+        position: absolute;
+        top: 20px;
+        left: 40px;
+        z-index: 3;
+    }
+
+    .logo img {
+        height: 85px;
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body,
+    html {
+        height: 100%;
+        background: black;
+    }
+
+    .background {
+        background-image: url("/Images/imgi_32_IN-en-20250721-TRIFECTA-fce1ec13-c750-47d4-9492-4bfeba755a4d_medium.jpg");
+        /* Replace this with actual image */
+        background-size: cover;
+        background-position: center;
+        height: 100%;
+        width: 100%;
+        position: relative;
+    }
+
+    .background::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.65);
+        z-index: 1;
+    }
+
+    .login-box {
+        position: relative;
+        z-index: 2;
+        max-width: 500px;
+        margin: auto;
+        padding: 60px 68px 40px;
+        background-color: rgba(0, 0, 0, 0.75);
+        margin-top: 100px;
+        color: #fff;
+    }
+
+    .login-box h1 {
+        margin-bottom: 25px;
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    .login-box input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        background: #333;
+        border: none;
+        color: white;
+        font-size: 16px;
+        border-radius: 4px;
+    }
+
+    .login-box button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 20px;
+        color: white;
+        font-weight: bold;
+        border: none;
+        font-size: 16px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    form button {
+        background: #e50914;
+    }
+
+    .alt-signin {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .alt-signin span {
+        color: #b3b3b3;
+    }
+
+    .code-btn {
+        margin-top: 15px;
+        width: 100%;
+        background: #444;
+        color: white;
+        border: none;
+        padding: 10px;
+        font-size: 15px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .forgot {
+        display: block;
+        margin-top: 15px;
+        font-size: 14px;
+        color: #b3b3b3;
+        text-decoration: none;
+    }
+
+    .remember {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 20px;
+        font-size: 14px;
+        color: #b3b3b3;
+    }
+
+    .signup a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .captcha {
+        font-size: 12px;
+        margin-top: 30px;
+        color: #8c8c8c;
+    }
+
+    .captcha a {
+        color: #0071eb;
+        text-decoration: none;
+    }
+
+    footer {
+        position: relative;
+        z-index: 2;
+        background: rgba(0, 0, 0, 0.75);
+        color: #757575;
+        padding: 40px;
+        margin-top: 50px;
+        font-size: 14px;
+    }
+
+    footer ul {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 20px 0;
+        list-style: none;
+    }
+
+    footer ul li {
+        width: 25%;
+        margin-bottom: 16px;
+    }
+
+    footer ul li a {
+        color: #757575;
+        text-decoration: none;
+    }
+
+    footer select {
+        background: #000;
+        color: #fff;
+        border: 1px solid #333;
+        padding: 8px;
+        border-radius: 3px;
+    }
+</style>
+
+<body>
+
+    <div class="background">
+        <div class="logo">
+            <img src="/Images/logo.png" alt="Netflix Logo" />
+        </div>
+        <div class="login-box">
+            <h1>Sign In</h1>
+            <form>
+                <input type="text" placeholder="Email or mobile number" required />
+                <input type="password" placeholder="Password" required />
+                <button type="submit">Sign In</button>
+            </form>
+
+            <div class="alt-signin">
+                <span>OR</span>
+                <button class="code-btn">Use a sign-in code</button>
+                <a href="#" class="forgot">Forgot password?</a>
+            </div>
+
+            <div class="remember">
+                <label>
+                    <input type="checkbox" checked /> Remember me
+                </label>
+                <span class="signup">New to Netflix? <a href="#">Sign up now.</a></span>
+            </div>
+
+            <p class="captcha">This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#">Learn
+                    more.</a></p>
+        </div>
+
+        <footer>
+            <p>Questions? Call 000-800-919-1743 (Toll-Free)</p>
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Help Centre</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+                <li><a href="#">Corporate Information</a></li>
+            </ul>
+            <select>
+                <option>🌐 English</option>
+            </select>
+        </footer>
+    </div>
+</body>
+
+</html>
